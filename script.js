@@ -18,13 +18,13 @@ const JUMP_FORCE = 800; //высота прыжка
 let  speed  = 320; // нач скорость
 const CEILING = -60; //верхняя граница
 
-loadSprite('bird', '/assets/bird.png'); //птица 
+loadSprite('bird', 'assets/bird.png'); //птица 
 
 //звуки
-loadSound('click', '/assets/click.mp3'); //кнопка
-loadSound('jump', '/assets/jump.mp3'); //прижки
-loadSound('score', '/assets/score.mp3'); //пролет трубы
-loadSound('hit', '/assets/hit.mp3'); // столкновение
+loadSound('click', 'assets/click.mp3'); //кнопка
+loadSound('jump', 'assets/jump.mp3'); //прижки
+loadSound('score', 'assets/score.mp3'); //пролет трубы
+loadSound('hit', 'assets/hit.mp3'); // столкновение
 
 //настройка физики и фона
 setGravity(GRAVITY);
